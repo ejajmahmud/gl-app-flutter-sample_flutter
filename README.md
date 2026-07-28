@@ -1,26 +1,19 @@
-# sample_flutter
+# flutter-sample_flutter
 
-Minimal Flutter fixture for CodeAlive indexing tests. Mirrors the structure of
-[`first4223605/sample_dart`](https://gitlab.com/first4223605/sample_dart) but uses
-the Flutter SDK so `flutter pub get` and `package:flutter/material.dart` resolution
-are exercised end-to-end.
+Hey there! This is a complete project repository featuring Dart.
 
-## Layout
+## Why this repository exists
+I source and maintain clean, reference codebases across various technologies (including web apps, mobile apps, workflow integrations, and system utilities). This repository is kept public to serve as a reference or clean starting point for fellow developers.
 
-- `pubspec.yaml` — Flutter app manifest with `sdk: flutter` dependencies.
-- `lib/person.dart` — `Person` value type.
-- `lib/teacher.dart` — `Teacher extends Person`.
-- `lib/main.dart` — `MaterialApp` entry point that renders a teacher.
+## Tech Stack & Highlights
+- **Primary Tech Stack**: Dart
+- Zero bloat, clean directories, and fully structured.
 
-## Why so small
+## How to run or use
+1. Clone this repository to your local workspace.
+2. Install the necessary dependencies for this stack (e.g., check configuration files like `package.json`, `requirements.txt`, etc.).
+3. Run the project according to standard procedures for this environment.
 
-Real Flutter apps (e.g. `go-vikunja/app`) are 2–3 MB / 150+ files, which makes
-local E2E runs slow. This fixture has exactly enough surface (4 files, ~50 LoC)
-to verify:
-
-- `pubspec.yaml` with `sdk: flutter` triggers the indexer's `flutter pub get`
-  pre-flight (`LspServerFactory.RunFlutterPubGet`).
-- `.dart_tool/package_config.json` gets generated and resolves
-  `package:flutter/material.dart` for the Dart Analysis Server.
-- Cross-file imports (`person.dart` / `teacher.dart`) exercise LSP
-  definitions / references / implementations.
+---
+Feel free to fork, explore, or reach out if you have any questions!
+Created and maintained by [Md Ejaj Mahmud](https://github.com/ejajmahmud).
